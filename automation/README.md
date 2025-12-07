@@ -1,0 +1,1 @@
+Automation folder containing Selenium + Java beginner scripts.

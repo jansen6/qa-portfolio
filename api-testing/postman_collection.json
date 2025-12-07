@@ -1,0 +1,31 @@
+{
+  "info": {
+    "name": "Beginner Login API Tests",
+    "_postman_id": "12345",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Successful Login",
+      "request": {
+        "method": "POST",
+        "url": "https://reqres.in/api/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\": \"eve.holt@reqres.in\", \"password\": \"cityslicka\"}"
+        }
+      }
+    },
+    {
+      "name": "Missing Password",
+      "request": {
+        "method": "POST",
+        "url": "https://reqres.in/api/login",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\": \"peter@klaven\"}"
+        }
+      }
+    }
+  ]
+}
